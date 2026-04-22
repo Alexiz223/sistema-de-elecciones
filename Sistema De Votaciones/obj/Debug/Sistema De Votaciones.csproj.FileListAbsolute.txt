@@ -1,0 +1,21 @@
+C:\Users\susam\source\repos\Sistema De Votaciones\Sistema De Votaciones\bin\Debug\Sistema De Votaciones.exe.config
+C:\Users\susam\source\repos\Sistema De Votaciones\Sistema De Votaciones\bin\Debug\Sistema De Votaciones.exe
+C:\Users\susam\source\repos\Sistema De Votaciones\Sistema De Votaciones\bin\Debug\Sistema De Votaciones.pdb
+C:\Users\susam\source\repos\Sistema De Votaciones\Sistema De Votaciones\bin\Debug\EntityFramework.dll
+C:\Users\susam\source\repos\Sistema De Votaciones\Sistema De Votaciones\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\susam\source\repos\Sistema De Votaciones\Sistema De Votaciones\bin\Debug\EntityFramework.xml
+C:\Users\susam\source\repos\Sistema De Votaciones\Sistema De Votaciones\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\susam\source\repos\Sistema De Votaciones\Sistema De Votaciones\obj\Debug\Sistema De Votaciones.csproj.AssemblyReference.cache
+C:\Users\susam\source\repos\Sistema De Votaciones\Sistema De Votaciones\obj\Debug\Sistemas_de_Prestamos.Forms.FrmLogin.resources
+C:\Users\susam\source\repos\Sistema De Votaciones\Sistema De Votaciones\obj\Debug\Sistemas_de_Prestamos.Forms.FrmRegistrar.resources
+C:\Users\susam\source\repos\Sistema De Votaciones\Sistema De Votaciones\obj\Debug\Sistema_De_Votaciones.Properties.Resources.resources
+C:\Users\susam\source\repos\Sistema De Votaciones\Sistema De Votaciones\obj\Debug\Sistema De Votaciones.csproj.GenerateResource.cache
+C:\Users\susam\source\repos\Sistema De Votaciones\Sistema De Votaciones\obj\Debug\Sistema De Votaciones.csproj.CoreCompileInputs.cache
+C:\Users\susam\source\repos\Sistema De Votaciones\Sistema De Votaciones\obj\Debug\Sistema .4518BFB6.Up2Date
+C:\Users\susam\source\repos\Sistema De Votaciones\Sistema De Votaciones\obj\Debug\Sistema De Votaciones.exe
+C:\Users\susam\source\repos\Sistema De Votaciones\Sistema De Votaciones\obj\Debug\Sistema De Votaciones.pdb
+C:\Users\susam\source\repos\Sistema De Votaciones\Sistema De Votaciones\obj\Debug\Sistema_De_Votaciones.MenuVotante.resources
+C:\Users\susam\source\repos\Sistema De Votaciones\Sistema De Votaciones\obj\Debug\Sistema_De_Votaciones.Forms.MenuADMIN.resources
+C:\Users\susam\source\repos\Sistema De Votaciones\Sistema De Votaciones\obj\Debug\Sistema_De_Votaciones.Forms.frmUsuario.resources
+C:\Users\susam\source\repos\Sistema De Votaciones\Sistema De Votaciones\obj\Debug\Sistema_De_Votaciones.Forms.frmCandidatos.resources
+C:\Users\susam\source\repos\Sistema De Votaciones\Sistema De Votaciones\obj\Debug\Sistema_De_Votaciones.Forms.frmPlanchas.resources

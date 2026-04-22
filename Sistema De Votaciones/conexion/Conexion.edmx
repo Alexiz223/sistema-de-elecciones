@@ -1,0 +1,363 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+      <Schema Namespace="EleccionesCafamModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+        <EntityType Name="Candidatos">
+          <Key>
+            <PropertyRef Name="CandidatoID" />
+          </Key>
+          <Property Name="CandidatoID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Nombre" Type="nvarchar" MaxLength="100" Nullable="false" />
+          <Property Name="Puesto" Type="nvarchar" MaxLength="100" />
+          <Property Name="PlanchaID" Type="int" Nullable="false" />
+        </EntityType>
+        <EntityType Name="Padrones">
+          <Key>
+            <PropertyRef Name="PadronID" />
+          </Key>
+          <Property Name="PadronID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Curso" Type="nvarchar" MaxLength="50" />
+          <Property Name="Seccion" Type="nvarchar" MaxLength="50" />
+        </EntityType>
+        <EntityType Name="Planchas">
+          <Key>
+            <PropertyRef Name="PlanchaID" />
+          </Key>
+          <Property Name="PlanchaID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Nombre" Type="nvarchar" MaxLength="100" Nullable="false" />
+          <Property Name="Logo" Type="nvarchar" MaxLength="255" />
+          <Property Name="Descripcion" Type="nvarchar" MaxLength="255" />
+        </EntityType>
+        <EntityType Name="UsuarioPadron">
+          <Key>
+            <PropertyRef Name="UsuarioID" />
+            <PropertyRef Name="PadronID" />
+          </Key>
+          <Property Name="UsuarioID" Type="int" Nullable="false" />
+          <Property Name="PadronID" Type="int" Nullable="false" />
+        </EntityType>
+        <EntityType Name="Usuarios">
+          <Key>
+            <PropertyRef Name="UsuarioID" />
+          </Key>
+          <Property Name="UsuarioID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Nombre" Type="nvarchar" MaxLength="100" Nullable="false" />
+          <Property Name="Curso" Type="nvarchar" MaxLength="50" />
+          <Property Name="Seccion" Type="nvarchar" MaxLength="50" />
+          <Property Name="Matricula" Type="nvarchar" MaxLength="50" />
+          <Property Name="Rol" Type="nvarchar" MaxLength="20" />
+        </EntityType>
+        <EntityType Name="Votos">
+          <Key>
+            <PropertyRef Name="VotoID" />
+          </Key>
+          <Property Name="VotoID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="UsuarioID" Type="int" Nullable="false" />
+          <Property Name="PlanchaID" Type="int" />
+          <Property Name="TipoVoto" Type="nvarchar" MaxLength="20" />
+          <Property Name="FechaVoto" Type="datetime" />
+        </EntityType>
+        <Association Name="FK__Candidato__Planc__628FA481">
+          <End Role="Planchas" Type="Self.Planchas" Multiplicity="1" />
+          <End Role="Candidatos" Type="Self.Candidatos" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Planchas">
+              <PropertyRef Name="PlanchaID" />
+            </Principal>
+            <Dependent Role="Candidatos">
+              <PropertyRef Name="PlanchaID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__UsuarioPa__Padro__68487DD7">
+          <End Role="Padrones" Type="Self.Padrones" Multiplicity="1" />
+          <End Role="UsuarioPadron" Type="Self.UsuarioPadron" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Padrones">
+              <PropertyRef Name="PadronID" />
+            </Principal>
+            <Dependent Role="UsuarioPadron">
+              <PropertyRef Name="PadronID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__UsuarioPa__Usuar__6754599E">
+          <End Role="Usuarios" Type="Self.Usuarios" Multiplicity="1" />
+          <End Role="UsuarioPadron" Type="Self.UsuarioPadron" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Usuarios">
+              <PropertyRef Name="UsuarioID" />
+            </Principal>
+            <Dependent Role="UsuarioPadron">
+              <PropertyRef Name="UsuarioID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Votos__PlanchaID__6E01572D">
+          <End Role="Planchas" Type="Self.Planchas" Multiplicity="0..1" />
+          <End Role="Votos" Type="Self.Votos" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Planchas">
+              <PropertyRef Name="PlanchaID" />
+            </Principal>
+            <Dependent Role="Votos">
+              <PropertyRef Name="PlanchaID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Votos__UsuarioID__6D0D32F4">
+          <End Role="Usuarios" Type="Self.Usuarios" Multiplicity="1" />
+          <End Role="Votos" Type="Self.Votos" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Usuarios">
+              <PropertyRef Name="UsuarioID" />
+            </Principal>
+            <Dependent Role="Votos">
+              <PropertyRef Name="UsuarioID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityContainer Name="EleccionesCafamModelStoreContainer">
+          <EntitySet Name="Candidatos" EntityType="Self.Candidatos" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Padrones" EntityType="Self.Padrones" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Planchas" EntityType="Self.Planchas" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="UsuarioPadron" EntityType="Self.UsuarioPadron" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Usuarios" EntityType="Self.Usuarios" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Votos" EntityType="Self.Votos" Schema="dbo" store:Type="Tables" />
+          <AssociationSet Name="FK__Candidato__Planc__628FA481" Association="Self.FK__Candidato__Planc__628FA481">
+            <End Role="Planchas" EntitySet="Planchas" />
+            <End Role="Candidatos" EntitySet="Candidatos" />
+          </AssociationSet>
+          <AssociationSet Name="FK__UsuarioPa__Padro__68487DD7" Association="Self.FK__UsuarioPa__Padro__68487DD7">
+            <End Role="Padrones" EntitySet="Padrones" />
+            <End Role="UsuarioPadron" EntitySet="UsuarioPadron" />
+          </AssociationSet>
+          <AssociationSet Name="FK__UsuarioPa__Usuar__6754599E" Association="Self.FK__UsuarioPa__Usuar__6754599E">
+            <End Role="Usuarios" EntitySet="Usuarios" />
+            <End Role="UsuarioPadron" EntitySet="UsuarioPadron" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Votos__PlanchaID__6E01572D" Association="Self.FK__Votos__PlanchaID__6E01572D">
+            <End Role="Planchas" EntitySet="Planchas" />
+            <End Role="Votos" EntitySet="Votos" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Votos__UsuarioID__6D0D32F4" Association="Self.FK__Votos__UsuarioID__6D0D32F4">
+            <End Role="Usuarios" EntitySet="Usuarios" />
+            <End Role="Votos" EntitySet="Votos" />
+          </AssociationSet>
+        </EntityContainer>
+      </Schema>
+    </edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="EleccionesCafamModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+        <EntityType Name="Candidatos">
+          <Key>
+            <PropertyRef Name="CandidatoID" />
+          </Key>
+          <Property Name="CandidatoID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Nombre" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="Puesto" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="PlanchaID" Type="Int32" Nullable="false" />
+          <NavigationProperty Name="Planchas" Relationship="Self.FK__Candidato__Planc__628FA481" FromRole="Candidatos" ToRole="Planchas" />
+        </EntityType>
+        <EntityType Name="Padrones">
+          <Key>
+            <PropertyRef Name="PadronID" />
+          </Key>
+          <Property Name="PadronID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Curso" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Seccion" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <NavigationProperty Name="Usuarios" Relationship="Self.UsuarioPadron" FromRole="Padrones" ToRole="Usuarios" />
+        </EntityType>
+        <EntityType Name="Planchas">
+          <Key>
+            <PropertyRef Name="PlanchaID" />
+          </Key>
+          <Property Name="PlanchaID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Nombre" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="Logo" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+          <Property Name="Descripcion" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+          <NavigationProperty Name="Candidatos" Relationship="Self.FK__Candidato__Planc__628FA481" FromRole="Planchas" ToRole="Candidatos" />
+          <NavigationProperty Name="Votos" Relationship="Self.FK__Votos__PlanchaID__6E01572D" FromRole="Planchas" ToRole="Votos" />
+        </EntityType>
+        <EntityType Name="Usuarios">
+          <Key>
+            <PropertyRef Name="UsuarioID" />
+          </Key>
+          <Property Name="UsuarioID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Nombre" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="Curso" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Seccion" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Matricula" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Rol" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
+          <NavigationProperty Name="Votos" Relationship="Self.FK__Votos__UsuarioID__6D0D32F4" FromRole="Usuarios" ToRole="Votos" />
+          <NavigationProperty Name="Padrones" Relationship="Self.UsuarioPadron" FromRole="Usuarios" ToRole="Padrones" />
+        </EntityType>
+        <EntityType Name="Votos">
+          <Key>
+            <PropertyRef Name="VotoID" />
+          </Key>
+          <Property Name="VotoID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="UsuarioID" Type="Int32" Nullable="false" />
+          <Property Name="PlanchaID" Type="Int32" />
+          <Property Name="TipoVoto" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
+          <Property Name="FechaVoto" Type="DateTime" Precision="3" />
+          <NavigationProperty Name="Planchas" Relationship="Self.FK__Votos__PlanchaID__6E01572D" FromRole="Votos" ToRole="Planchas" />
+          <NavigationProperty Name="Usuarios" Relationship="Self.FK__Votos__UsuarioID__6D0D32F4" FromRole="Votos" ToRole="Usuarios" />
+        </EntityType>
+        <Association Name="FK__Candidato__Planc__628FA481">
+          <End Role="Planchas" Type="Self.Planchas" Multiplicity="1" />
+          <End Role="Candidatos" Type="Self.Candidatos" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Planchas">
+              <PropertyRef Name="PlanchaID" />
+            </Principal>
+            <Dependent Role="Candidatos">
+              <PropertyRef Name="PlanchaID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Votos__PlanchaID__6E01572D">
+          <End Role="Planchas" Type="Self.Planchas" Multiplicity="0..1" />
+          <End Role="Votos" Type="Self.Votos" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Planchas">
+              <PropertyRef Name="PlanchaID" />
+            </Principal>
+            <Dependent Role="Votos">
+              <PropertyRef Name="PlanchaID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Votos__UsuarioID__6D0D32F4">
+          <End Role="Usuarios" Type="Self.Usuarios" Multiplicity="1" />
+          <End Role="Votos" Type="Self.Votos" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Usuarios">
+              <PropertyRef Name="UsuarioID" />
+            </Principal>
+            <Dependent Role="Votos">
+              <PropertyRef Name="UsuarioID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="UsuarioPadron">
+          <End Role="Padrones" Type="Self.Padrones" Multiplicity="*" />
+          <End Role="Usuarios" Type="Self.Usuarios" Multiplicity="*" />
+        </Association>
+        <EntityContainer Name="EleccionesCafamEntities" annotation:LazyLoadingEnabled="true">
+          <EntitySet Name="Candidatos" EntityType="Self.Candidatos" />
+          <EntitySet Name="Padrones" EntityType="Self.Padrones" />
+          <EntitySet Name="Planchas" EntityType="Self.Planchas" />
+          <EntitySet Name="Usuarios" EntityType="Self.Usuarios" />
+          <EntitySet Name="Votos" EntityType="Self.Votos" />
+          <AssociationSet Name="FK__Candidato__Planc__628FA481" Association="Self.FK__Candidato__Planc__628FA481">
+            <End Role="Planchas" EntitySet="Planchas" />
+            <End Role="Candidatos" EntitySet="Candidatos" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Votos__PlanchaID__6E01572D" Association="Self.FK__Votos__PlanchaID__6E01572D">
+            <End Role="Planchas" EntitySet="Planchas" />
+            <End Role="Votos" EntitySet="Votos" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Votos__UsuarioID__6D0D32F4" Association="Self.FK__Votos__UsuarioID__6D0D32F4">
+            <End Role="Usuarios" EntitySet="Usuarios" />
+            <End Role="Votos" EntitySet="Votos" />
+          </AssociationSet>
+          <AssociationSet Name="UsuarioPadron" Association="Self.UsuarioPadron">
+            <End Role="Padrones" EntitySet="Padrones" />
+            <End Role="Usuarios" EntitySet="Usuarios" />
+          </AssociationSet>
+        </EntityContainer>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="EleccionesCafamModelStoreContainer" CdmEntityContainer="EleccionesCafamEntities">
+          <EntitySetMapping Name="Candidatos">
+            <EntityTypeMapping TypeName="EleccionesCafamModel.Candidatos">
+              <MappingFragment StoreEntitySet="Candidatos">
+                <ScalarProperty Name="CandidatoID" ColumnName="CandidatoID" />
+                <ScalarProperty Name="Nombre" ColumnName="Nombre" />
+                <ScalarProperty Name="Puesto" ColumnName="Puesto" />
+                <ScalarProperty Name="PlanchaID" ColumnName="PlanchaID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Padrones">
+            <EntityTypeMapping TypeName="EleccionesCafamModel.Padrones">
+              <MappingFragment StoreEntitySet="Padrones">
+                <ScalarProperty Name="PadronID" ColumnName="PadronID" />
+                <ScalarProperty Name="Curso" ColumnName="Curso" />
+                <ScalarProperty Name="Seccion" ColumnName="Seccion" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Planchas">
+            <EntityTypeMapping TypeName="EleccionesCafamModel.Planchas">
+              <MappingFragment StoreEntitySet="Planchas">
+                <ScalarProperty Name="PlanchaID" ColumnName="PlanchaID" />
+                <ScalarProperty Name="Nombre" ColumnName="Nombre" />
+                <ScalarProperty Name="Logo" ColumnName="Logo" />
+                <ScalarProperty Name="Descripcion" ColumnName="Descripcion" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Usuarios">
+            <EntityTypeMapping TypeName="EleccionesCafamModel.Usuarios">
+              <MappingFragment StoreEntitySet="Usuarios">
+                <ScalarProperty Name="UsuarioID" ColumnName="UsuarioID" />
+                <ScalarProperty Name="Nombre" ColumnName="Nombre" />
+                <ScalarProperty Name="Curso" ColumnName="Curso" />
+                <ScalarProperty Name="Seccion" ColumnName="Seccion" />
+                <ScalarProperty Name="Matricula" ColumnName="Matricula" />
+                <ScalarProperty Name="Rol" ColumnName="Rol" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Votos">
+            <EntityTypeMapping TypeName="EleccionesCafamModel.Votos">
+              <MappingFragment StoreEntitySet="Votos">
+                <ScalarProperty Name="VotoID" ColumnName="VotoID" />
+                <ScalarProperty Name="UsuarioID" ColumnName="UsuarioID" />
+                <ScalarProperty Name="PlanchaID" ColumnName="PlanchaID" />
+                <ScalarProperty Name="TipoVoto" ColumnName="TipoVoto" />
+                <ScalarProperty Name="FechaVoto" ColumnName="FechaVoto" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <AssociationSetMapping Name="UsuarioPadron" TypeName="EleccionesCafamModel.UsuarioPadron" StoreEntitySet="UsuarioPadron">
+            <EndProperty Name="Padrones">
+              <ScalarProperty Name="PadronID" ColumnName="PadronID" />
+            </EndProperty>
+            <EndProperty Name="Usuarios">
+              <ScalarProperty Name="UsuarioID" ColumnName="UsuarioID" />
+            </EndProperty>
+          </AssociationSetMapping>
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="false" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="true" />
+        <DesignerProperty Name="UseLegacyProvider" Value="false" />
+        <DesignerProperty Name="CodeGenerationStrategy" Value="None" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams></Diagrams>
+  </Designer>
+</edmx:Edmx>

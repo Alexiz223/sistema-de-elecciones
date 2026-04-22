@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="e2c5e2b02a1648c4b06507fc67b37c40" Name="Diagram1">
+        <EntityTypeShape EntityType="EleccionesCafamModel.Candidatos" Width="1.5" PointX="3" PointY="4" IsExpanded="true" />
+        <EntityTypeShape EntityType="EleccionesCafamModel.Padrones" Width="1.5" PointX="1.5" PointY="10.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="EleccionesCafamModel.Planchas" Width="1.5" PointX="0.75" PointY="3.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="EleccionesCafamModel.Usuarios" Width="1.5" PointX="0.75" PointY="7.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="EleccionesCafamModel.Votos" Width="1.5" PointX="3" PointY="0.75" IsExpanded="true" />
+        <AssociationConnector Association="EleccionesCafamModel.FK__Candidato__Planc__628FA481" ManuallyRouted="false" />
+        <AssociationConnector Association="EleccionesCafamModel.FK__Votos__PlanchaID__6E01572D" ManuallyRouted="false" />
+        <AssociationConnector Association="EleccionesCafamModel.FK__Votos__UsuarioID__6D0D32F4" ManuallyRouted="false" />
+        <AssociationConnector Association="EleccionesCafamModel.UsuarioPadron" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

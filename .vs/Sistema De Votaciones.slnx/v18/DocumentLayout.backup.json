@@ -1,0 +1,580 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|c:\\users\\susam\\source\\repos\\sistema de votaciones\\sistema de votaciones\\forms\\frmusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|solutionrelative:sistema de votaciones\\forms\\frmusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|c:\\users\\susam\\source\\repos\\sistema de votaciones\\sistema de votaciones\\forms\\frmusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|solutionrelative:sistema de votaciones\\forms\\frmusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|c:\\users\\susam\\source\\repos\\sistema de votaciones\\sistema de votaciones\\dal\\usuariodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|solutionrelative:sistema de votaciones\\dal\\usuariodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|c:\\users\\susam\\source\\repos\\sistema de votaciones\\sistema de votaciones\\bll\\usuariobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|solutionrelative:sistema de votaciones\\bll\\usuariobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\sistema de votaciones\\forms\\frmregistrar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|solutionrelative:sistema de votaciones\\forms\\frmregistrar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\sistema de votaciones\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|solutionrelative:sistema de votaciones\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\sistema de votaciones\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|solutionrelative:sistema de votaciones\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\sistema de votaciones\\forms\\frmregistrar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|solutionrelative:sistema de votaciones\\forms\\frmregistrar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\sistema de votaciones\\forms\\menuadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|solutionrelative:sistema de votaciones\\forms\\menuadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\sistema de votaciones\\bll\\loginbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|solutionrelative:sistema de votaciones\\bll\\loginbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\sistema de votaciones\\dal\\logindal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|solutionrelative:sistema de votaciones\\dal\\logindal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\sistema de votaciones\\forms\\reportes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|solutionrelative:sistema de votaciones\\forms\\reportes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\sistema de votaciones\\forms\\registro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|solutionrelative:sistema de votaciones\\forms\\registro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|c:\\users\\susam\\source\\repos\\sistema de votaciones\\sistema de votaciones\\forms\\menuvotante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|solutionrelative:sistema de votaciones\\forms\\menuvotante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|c:\\users\\susam\\source\\repos\\sistema de votaciones\\sistema de votaciones\\forms\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|solutionrelative:sistema de votaciones\\forms\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\sistema de votaciones\\forms\\candidatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|solutionrelative:sistema de votaciones\\forms\\candidatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\sistema de votaciones\\forms\\menuadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|solutionrelative:sistema de votaciones\\forms\\menuadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|c:\\users\\susam\\source\\repos\\sistema de votaciones\\sistema de votaciones\\forms\\candidatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|solutionrelative:sistema de votaciones\\forms\\candidatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|c:\\users\\susam\\source\\repos\\sistema de votaciones\\sistema de votaciones\\forms\\planchas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|solutionrelative:sistema de votaciones\\forms\\planchas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\sistema de votaciones\\forms\\planchas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|solutionrelative:sistema de votaciones\\forms\\planchas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\sistema de votaciones\\forms\\votaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|solutionrelative:sistema de votaciones\\forms\\votaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|c:\\users\\susam\\source\\repos\\sistema de votaciones\\sistema de votaciones\\forms\\menuvotante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|solutionrelative:sistema de votaciones\\forms\\menuvotante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\sistema de votaciones\\bll\\votosbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|solutionrelative:sistema de votaciones\\bll\\votosbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\sistema de votaciones\\bll\\reportesbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|solutionrelative:sistema de votaciones\\bll\\reportesbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\sistema de votaciones\\bll\\planchasbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|solutionrelative:sistema de votaciones\\bll\\planchasbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|c:\\users\\susam\\source\\repos\\sistema de votaciones\\sistema de votaciones\\forms\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|solutionrelative:sistema de votaciones\\forms\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\sistema de votaciones\\dal\\candidatosdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|solutionrelative:sistema de votaciones\\dal\\candidatosdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\sistema de votaciones\\conexion\\conexionelecciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|solutionrelative:sistema de votaciones\\conexion\\conexionelecciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\sistema de votaciones\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|solutionrelative:sistema de votaciones\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\sistema de votaciones\\conexion\\conexion.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|solutionrelative:sistema de votaciones\\conexion\\conexion.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\sistema de votaciones\\dal\\planchasdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|solutionrelative:sistema de votaciones\\dal\\planchasdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\sistema de votaciones\\bll\\candidatosbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|solutionrelative:sistema de votaciones\\bll\\candidatosbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\sistema de votaciones\\dal\\reportesdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|solutionrelative:sistema de votaciones\\dal\\reportesdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\sistema de votaciones\\dal\\votosdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73A3753B-87D1-4881-BBD6-20FE89624D73}|Sistema De Votaciones\\Sistema De Votaciones.csproj|solutionrelative:sistema de votaciones\\dal\\votosdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmUsuario.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\Forms\\frmUsuario.cs",
+              "RelativeDocumentMoniker": "Sistema De Votaciones\\Forms\\frmUsuario.cs",
+              "ToolTip": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\Forms\\frmUsuario.cs [Design]*",
+              "RelativeToolTip": "Sistema De Votaciones\\Forms\\frmUsuario.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T21:07:44.201Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\Forms\\frmUsuario.cs",
+              "RelativeDocumentMoniker": "Sistema De Votaciones\\Forms\\frmUsuario.cs",
+              "ToolTip": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\Forms\\frmUsuario.cs*",
+              "RelativeToolTip": "Sistema De Votaciones\\Forms\\frmUsuario.cs*",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAtwHYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T21:07:52.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\Program.cs",
+              "RelativeDocumentMoniker": "Sistema De Votaciones\\Program.cs",
+              "ToolTip": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\Program.cs",
+              "RelativeToolTip": "Sistema De Votaciones\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T13:57:33.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmRegistrar.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\Forms\\FrmRegistrar.cs",
+              "RelativeDocumentMoniker": "Sistema De Votaciones\\Forms\\FrmRegistrar.cs",
+              "ToolTip": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\Forms\\FrmRegistrar.cs [Design]",
+              "RelativeToolTip": "Sistema De Votaciones\\Forms\\FrmRegistrar.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T15:28:06.352Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsuarioBLL.cs",
+              "DocumentMoniker": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\BLL\\UsuarioBLL.cs",
+              "RelativeDocumentMoniker": "Sistema De Votaciones\\BLL\\UsuarioBLL.cs",
+              "ToolTip": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\BLL\\UsuarioBLL.cs",
+              "RelativeToolTip": "Sistema De Votaciones\\BLL\\UsuarioBLL.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T20:45:38.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UsuarioDAL.cs",
+              "DocumentMoniker": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\DAL\\UsuarioDAL.cs",
+              "RelativeDocumentMoniker": "Sistema De Votaciones\\DAL\\UsuarioDAL.cs",
+              "ToolTip": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\DAL\\UsuarioDAL.cs*",
+              "RelativeToolTip": "Sistema De Votaciones\\DAL\\UsuarioDAL.cs*",
+              "ViewState": "AgIAACQAAAAAAAAAAAA7wEYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T20:45:24.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\App.config",
+              "RelativeDocumentMoniker": "Sistema De Votaciones\\App.config",
+              "ToolTip": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\App.config",
+              "RelativeToolTip": "Sistema De Votaciones\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-04-21T16:12:13.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FrmRegistrar.cs",
+              "DocumentMoniker": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\Forms\\FrmRegistrar.cs",
+              "RelativeDocumentMoniker": "Sistema De Votaciones\\Forms\\FrmRegistrar.cs",
+              "ToolTip": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\Forms\\FrmRegistrar.cs",
+              "RelativeToolTip": "Sistema De Votaciones\\Forms\\FrmRegistrar.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T15:27:31.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MenuADMIN.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\Forms\\MenuADMIN.cs",
+              "RelativeDocumentMoniker": "Sistema De Votaciones\\Forms\\MenuADMIN.cs",
+              "ToolTip": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\Forms\\MenuADMIN.cs [Design]",
+              "RelativeToolTip": "Sistema De Votaciones\\Forms\\MenuADMIN.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T17:55:11.293Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginBLL.cs",
+              "DocumentMoniker": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\BLL\\LoginBLL.cs",
+              "RelativeDocumentMoniker": "Sistema De Votaciones\\BLL\\LoginBLL.cs",
+              "ToolTip": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\BLL\\LoginBLL.cs",
+              "RelativeToolTip": "Sistema De Votaciones\\BLL\\LoginBLL.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAQwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T14:10:54.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginDAL.cs",
+              "DocumentMoniker": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\DAL\\LoginDAL.cs",
+              "RelativeDocumentMoniker": "Sistema De Votaciones\\DAL\\LoginDAL.cs",
+              "ToolTip": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\DAL\\LoginDAL.cs",
+              "RelativeToolTip": "Sistema De Votaciones\\DAL\\LoginDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T14:08:29.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Reportes.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\Forms\\Reportes.cs",
+              "RelativeDocumentMoniker": "Sistema De Votaciones\\Forms\\Reportes.cs",
+              "ToolTip": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\Forms\\Reportes.cs [Design]",
+              "RelativeToolTip": "Sistema De Votaciones\\Forms\\Reportes.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T14:13:18.427Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Registro.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\Forms\\Registro.cs",
+              "RelativeDocumentMoniker": "Sistema De Votaciones\\Forms\\Registro.cs",
+              "ToolTip": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\Forms\\Registro.cs [Design]",
+              "RelativeToolTip": "Sistema De Votaciones\\Forms\\Registro.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T14:11:49.858Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MenuVotante.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\Forms\\MenuVotante.cs",
+              "RelativeDocumentMoniker": "Sistema De Votaciones\\Forms\\MenuVotante.cs",
+              "ToolTip": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\Forms\\MenuVotante.cs [Design]",
+              "RelativeToolTip": "Sistema De Votaciones\\Forms\\MenuVotante.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T13:23:07.423Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FrmLogin.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\Forms\\FrmLogin.cs",
+              "RelativeDocumentMoniker": "Sistema De Votaciones\\Forms\\FrmLogin.cs",
+              "ToolTip": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\Forms\\FrmLogin.cs [Design]",
+              "RelativeToolTip": "Sistema De Votaciones\\Forms\\FrmLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T20:31:27.109Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Candidatos.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\Forms\\Candidatos.cs",
+              "RelativeDocumentMoniker": "Sistema De Votaciones\\Forms\\Candidatos.cs",
+              "ToolTip": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\Forms\\Candidatos.cs [Design]",
+              "RelativeToolTip": "Sistema De Votaciones\\Forms\\Candidatos.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T15:19:15.69Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MenuADMIN.cs",
+              "DocumentMoniker": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\Forms\\MenuADMIN.cs",
+              "RelativeDocumentMoniker": "Sistema De Votaciones\\Forms\\MenuADMIN.cs",
+              "ToolTip": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\Forms\\MenuADMIN.cs",
+              "RelativeToolTip": "Sistema De Votaciones\\Forms\\MenuADMIN.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAIwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T17:55:12.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Candidatos.cs",
+              "DocumentMoniker": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\Forms\\Candidatos.cs",
+              "RelativeDocumentMoniker": "Sistema De Votaciones\\Forms\\Candidatos.cs",
+              "ToolTip": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\Forms\\Candidatos.cs",
+              "RelativeToolTip": "Sistema De Votaciones\\Forms\\Candidatos.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAiwAwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T21:09:26.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Planchas.cs",
+              "DocumentMoniker": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\Forms\\Planchas.cs",
+              "RelativeDocumentMoniker": "Sistema De Votaciones\\Forms\\Planchas.cs",
+              "ToolTip": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\Forms\\Planchas.cs",
+              "RelativeToolTip": "Sistema De Votaciones\\Forms\\Planchas.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAiwAwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T21:08:42.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Planchas.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\Forms\\Planchas.cs",
+              "RelativeDocumentMoniker": "Sistema De Votaciones\\Forms\\Planchas.cs",
+              "ToolTip": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\Forms\\Planchas.cs [Design]",
+              "RelativeToolTip": "Sistema De Votaciones\\Forms\\Planchas.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T15:18:43.299Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Votaciones.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\Forms\\Votaciones.cs",
+              "RelativeDocumentMoniker": "Sistema De Votaciones\\Forms\\Votaciones.cs",
+              "ToolTip": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\Forms\\Votaciones.cs [Design]",
+              "RelativeToolTip": "Sistema De Votaciones\\Forms\\Votaciones.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T14:12:57.234Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MenuVotante.cs",
+              "DocumentMoniker": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\Forms\\MenuVotante.cs",
+              "RelativeDocumentMoniker": "Sistema De Votaciones\\Forms\\MenuVotante.cs",
+              "ToolTip": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\Forms\\MenuVotante.cs",
+              "RelativeToolTip": "Sistema De Votaciones\\Forms\\MenuVotante.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAIwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T17:55:14.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ReportesBLL.cs",
+              "DocumentMoniker": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\BLL\\ReportesBLL.cs",
+              "RelativeDocumentMoniker": "Sistema De Votaciones\\BLL\\ReportesBLL.cs",
+              "ToolTip": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\BLL\\ReportesBLL.cs",
+              "RelativeToolTip": "Sistema De Votaciones\\BLL\\ReportesBLL.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAuwE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T14:28:34.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PlanchasBLL.cs",
+              "DocumentMoniker": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\BLL\\PlanchasBLL.cs",
+              "RelativeDocumentMoniker": "Sistema De Votaciones\\BLL\\PlanchasBLL.cs",
+              "ToolTip": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\BLL\\PlanchasBLL.cs",
+              "RelativeToolTip": "Sistema De Votaciones\\BLL\\PlanchasBLL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T14:50:57.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "FrmLogin.cs",
+              "DocumentMoniker": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\Forms\\FrmLogin.cs",
+              "RelativeDocumentMoniker": "Sistema De Votaciones\\Forms\\FrmLogin.cs",
+              "ToolTip": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\Forms\\FrmLogin.cs",
+              "RelativeToolTip": "Sistema De Votaciones\\Forms\\FrmLogin.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAApwF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T15:26:36.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "VotosBLL.cs",
+              "DocumentMoniker": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\BLL\\VotosBLL.cs",
+              "RelativeDocumentMoniker": "Sistema De Votaciones\\BLL\\VotosBLL.cs",
+              "ToolTip": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\BLL\\VotosBLL.cs",
+              "RelativeToolTip": "Sistema De Votaciones\\BLL\\VotosBLL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T14:23:29.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CandidatosDAL.cs",
+              "DocumentMoniker": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\DAL\\CandidatosDAL.cs",
+              "RelativeDocumentMoniker": "Sistema De Votaciones\\DAL\\CandidatosDAL.cs",
+              "ToolTip": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\DAL\\CandidatosDAL.cs",
+              "RelativeToolTip": "Sistema De Votaciones\\DAL\\CandidatosDAL.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAAwJQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T15:23:01.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Conexionelecciones.cs",
+              "DocumentMoniker": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\conexion\\Conexionelecciones.cs",
+              "RelativeDocumentMoniker": "Sistema De Votaciones\\conexion\\Conexionelecciones.cs",
+              "ToolTip": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\conexion\\Conexionelecciones.cs",
+              "RelativeToolTip": "Sistema De Votaciones\\conexion\\Conexionelecciones.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T16:16:21.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\packages.config",
+              "RelativeDocumentMoniker": "Sistema De Votaciones\\packages.config",
+              "ToolTip": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\packages.config",
+              "RelativeToolTip": "Sistema De Votaciones\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-04-21T16:16:30.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Conexion.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\conexion\\Conexion.edmx",
+              "RelativeDocumentMoniker": "Sistema De Votaciones\\conexion\\Conexion.edmx",
+              "ToolTip": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\conexion\\Conexion.edmx [Diagram1]",
+              "RelativeToolTip": "Sistema De Votaciones\\conexion\\Conexion.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-04-21T13:38:15.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "PlanchasDAL.cs",
+              "DocumentMoniker": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\DAL\\PlanchasDAL.cs",
+              "RelativeDocumentMoniker": "Sistema De Votaciones\\DAL\\PlanchasDAL.cs",
+              "ToolTip": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\DAL\\PlanchasDAL.cs",
+              "RelativeToolTip": "Sistema De Votaciones\\DAL\\PlanchasDAL.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAgwJUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T14:48:33.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CandidatosBLL.cs",
+              "DocumentMoniker": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\BLL\\CandidatosBLL.cs",
+              "RelativeDocumentMoniker": "Sistema De Votaciones\\BLL\\CandidatosBLL.cs",
+              "ToolTip": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\BLL\\CandidatosBLL.cs",
+              "RelativeToolTip": "Sistema De Votaciones\\BLL\\CandidatosBLL.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAkwFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T15:23:21.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ReportesDAL.cs",
+              "DocumentMoniker": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\DAL\\ReportesDAL.cs",
+              "RelativeDocumentMoniker": "Sistema De Votaciones\\DAL\\ReportesDAL.cs",
+              "ToolTip": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\DAL\\ReportesDAL.cs",
+              "RelativeToolTip": "Sistema De Votaciones\\DAL\\ReportesDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T14:39:06.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "VotosDAL.cs",
+              "DocumentMoniker": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\DAL\\VotosDAL.cs",
+              "RelativeDocumentMoniker": "Sistema De Votaciones\\DAL\\VotosDAL.cs",
+              "ToolTip": "C:\\Users\\susam\\source\\repos\\Sistema De Votaciones\\Sistema De Votaciones\\DAL\\VotosDAL.cs",
+              "RelativeToolTip": "Sistema De Votaciones\\DAL\\VotosDAL.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAgwGoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T14:22:58.347Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

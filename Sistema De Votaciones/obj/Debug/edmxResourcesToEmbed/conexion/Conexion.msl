@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="EleccionesCafamModelStoreContainer" CdmEntityContainer="EleccionesCafamEntities">
+    <EntitySetMapping Name="Candidatos">
+      <EntityTypeMapping TypeName="EleccionesCafamModel.Candidatos">
+        <MappingFragment StoreEntitySet="Candidatos">
+          <ScalarProperty Name="CandidatoID" ColumnName="CandidatoID" />
+          <ScalarProperty Name="Nombre" ColumnName="Nombre" />
+          <ScalarProperty Name="Puesto" ColumnName="Puesto" />
+          <ScalarProperty Name="PlanchaID" ColumnName="PlanchaID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Padrones">
+      <EntityTypeMapping TypeName="EleccionesCafamModel.Padrones">
+        <MappingFragment StoreEntitySet="Padrones">
+          <ScalarProperty Name="PadronID" ColumnName="PadronID" />
+          <ScalarProperty Name="Curso" ColumnName="Curso" />
+          <ScalarProperty Name="Seccion" ColumnName="Seccion" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Planchas">
+      <EntityTypeMapping TypeName="EleccionesCafamModel.Planchas">
+        <MappingFragment StoreEntitySet="Planchas">
+          <ScalarProperty Name="PlanchaID" ColumnName="PlanchaID" />
+          <ScalarProperty Name="Nombre" ColumnName="Nombre" />
+          <ScalarProperty Name="Logo" ColumnName="Logo" />
+          <ScalarProperty Name="Descripcion" ColumnName="Descripcion" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Usuarios">
+      <EntityTypeMapping TypeName="EleccionesCafamModel.Usuarios">
+        <MappingFragment StoreEntitySet="Usuarios">
+          <ScalarProperty Name="UsuarioID" ColumnName="UsuarioID" />
+          <ScalarProperty Name="Nombre" ColumnName="Nombre" />
+          <ScalarProperty Name="Curso" ColumnName="Curso" />
+          <ScalarProperty Name="Seccion" ColumnName="Seccion" />
+          <ScalarProperty Name="Matricula" ColumnName="Matricula" />
+          <ScalarProperty Name="Rol" ColumnName="Rol" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Votos">
+      <EntityTypeMapping TypeName="EleccionesCafamModel.Votos">
+        <MappingFragment StoreEntitySet="Votos">
+          <ScalarProperty Name="VotoID" ColumnName="VotoID" />
+          <ScalarProperty Name="UsuarioID" ColumnName="UsuarioID" />
+          <ScalarProperty Name="PlanchaID" ColumnName="PlanchaID" />
+          <ScalarProperty Name="TipoVoto" ColumnName="TipoVoto" />
+          <ScalarProperty Name="FechaVoto" ColumnName="FechaVoto" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <AssociationSetMapping Name="UsuarioPadron" TypeName="EleccionesCafamModel.UsuarioPadron" StoreEntitySet="UsuarioPadron">
+      <EndProperty Name="Padrones">
+        <ScalarProperty Name="PadronID" ColumnName="PadronID" />
+      </EndProperty>
+      <EndProperty Name="Usuarios">
+        <ScalarProperty Name="UsuarioID" ColumnName="UsuarioID" />
+      </EndProperty>
+    </AssociationSetMapping>
+  </EntityContainerMapping>
+</Mapping>
