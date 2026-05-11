@@ -31,6 +31,9 @@ namespace Sistema_De_Votaciones.Forms
             txtMatricula.Text = matriculaGenerada;
 
             dataGridView1.DataSource = usuariosService.ListarUsuarios();
+
+            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox1.ImageLocation = "https://cafam.edu.do/media/jmgdo3mh/logo-cafam.png";
         }
         private string GenerarMatricula()
         {
@@ -205,6 +208,11 @@ namespace Sistema_De_Votaciones.Forms
         }
 
         private void txtNombre_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void txtNombre_Enter(object sender, EventArgs e)
         {
 
         }

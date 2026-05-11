@@ -60,6 +60,48 @@ namespace Sistemas_de_Prestamos.Forms
 
         private void FrmRegistrar_Load(object sender, EventArgs e)
         {
+            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox1.ImageLocation = "https://cafam.edu.do/media/jmgdo3mh/logo-cafam.png";
+        }
+
+        private void txtNombre_Enter(object sender, EventArgs e)
+        {
+            if (txtNombre.Text == "Nombre")
+            {
+                txtNombre.Text = "";
+
+            }
+        }
+
+        private void txtNombre_Leave(object sender, EventArgs e)
+        {
+            if (txtNombre.Text == "")
+            {
+                txtNombre.Text = "Nombre";
+
+            }
+        }
+
+        private void txtCurso_Leave(object sender, EventArgs e)
+        {
+            if (txtCurso.Text == "")
+            {
+                txtCurso.Text = "Curso";
+
+            }
+        }
+
+        private void txtCurso_Enter(object sender, EventArgs e)
+        {
+            if (txtCurso.Text == "Curso")
+            {
+                txtCurso.Text = "";
+
+            }
+        }
+
+        private void Seccion_Enter(object sender, EventArgs e)
+        {
 
         }
     }

@@ -27,6 +27,9 @@ namespace Sistema_De_Votaciones.Forms
             CandidatosBLL candidatosService = new CandidatosBLL(connectionString);
             dataGridView1.DataSource = candidatosService.ObtenerCandidatos();
             pictureBox1.BackColor = Color.Black;
+
+            pictureBox2.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox2.ImageLocation = "https://cafam.edu.do/media/jmgdo3mh/logo-cafam.png";
         }
 
      private void LimpiarCampos()

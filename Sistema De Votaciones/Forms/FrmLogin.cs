@@ -1,11 +1,12 @@
-﻿using Sistema_De_Votaciones.Forms;
+﻿using Sistema_De_Votaciones;
+using Sistema_De_Votaciones.Forms;
 using SistemaVotaciones.BLL;
 using SistemaVotaciones.DAL;
 using System;
 using System.Data;
 using System.Data.SqlClient;
+using System.Drawing;
 using System.Windows.Forms;
-using Sistema_De_Votaciones;
 
 namespace Sistemas_de_Prestamos.Forms
 {
@@ -105,7 +106,30 @@ namespace Sistemas_de_Prestamos.Forms
 
         private void FrmLogin_Load(object sender, EventArgs e)
         {
+            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox1.ImageLocation = "https://cafam.edu.do/media/jmgdo3mh/logo-cafam.png";
+            this.ActiveControl = button7;
+        }
 
+        private void matriculatxt_Enter(object sender, EventArgs e)
+        {
+            if (matriculatxt.Text == "Matricula")
+            {
+                matriculatxt.Text = "";
+
+            }
+        }
+
+        private void matriculatxt_Leave(object sender, EventArgs e)
+        {
+            if (matriculatxt.Text == "")
+            {
+                matriculatxt.Text = "Matricula";
+
+            }
         }
     }
 }
+
+    
+

@@ -27,7 +27,8 @@ namespace Sistema_De_Votaciones.Forms
 
         private void MenuADMIN_Load(object sender, EventArgs e)
         {
-
+            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox1.ImageLocation = "https://cafam.edu.do/media/jmgdo3mh/logo-cafam.png";
         }
 
         private void button6_Click(object sender, EventArgs e)
